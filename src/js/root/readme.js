@@ -210,7 +210,7 @@ function updatePrerequisites(readmeMdPath) {
     prerequisites = twoEol + '### Apache and php' + twoEol + '* `Apache ' + swVersionConst.APACHE + '` or higher' + os.EOL + '* `php ' + swVersionConst.PHP + '` or higher';
   }
   if (projectConfig.general.useDocker) {
-    prerequisites = twoEol + '### Docker' + twoEol + '* `docker ' + swVersionConst.DOCKER + '` or higher' + os.EOL + '* `docker compose ' + swVersionConst.DOCKER_COMPOSE + '` or higher';
+    prerequisites += twoEol + '### Docker' + twoEol + '* `docker ' + swVersionConst.DOCKER + '` or higher' + os.EOL + '* `docker compose ' + swVersionConst.DOCKER_COMPOSE + '` or higher';
   }
   if (swHelper.isJava()) {
     prerequisites += twoEol + '### Java' + twoEol + '* `jdk ' + swVersionConst.JDK + '` or higher';
